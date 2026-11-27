@@ -1,7 +1,7 @@
 === GP Live Preview Installer ===
 Contributors: meloniq
 Tags: glotpress, live preview, installer
-Tested up to: 7.0
+Tested up to: 7.2
 Stable tag: 1.0
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
